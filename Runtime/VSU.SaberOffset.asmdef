@@ -1,0 +1,14 @@
+{
+    "name": "VSU.SaberOffset",
+    "rootNamespace": "VSU.SaberOffset",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

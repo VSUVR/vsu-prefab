@@ -1,0 +1,24 @@
+{
+    "name": "VSU.SaberOffset.Editor",
+    "rootNamespace": "VSU.SaberOffset.Editor",
+    "references": [
+        "VSU.SaberOffset"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.vrchat.base",
+            "expression": "3.10.6",
+            "define": "VSU_TRICKS"
+        }
+    ],
+    "noEngineReferences": false
+}
